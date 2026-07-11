@@ -96,8 +96,6 @@ FROM software AS app
 
 WORKDIR /workspace
 
-# ---- 不设置 root 密码，创建用户并赋予 sudo 权限 ----
-# root 密码保持锁定（不可直接登录），通过环境变量可设置普通用户密码
 RUN --mount=type=secret,id=root_pwd \
     echo "root:$(cat /run/secrets/root_pwd)" | chpasswd
 
