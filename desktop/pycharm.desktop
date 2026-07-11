@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=PyCharm Community
+Comment=Python IDE
+Exec=/opt/pycharm/bin/pycharm.sh
+Icon=/opt/pycharm/bin/pycharm.png
+Terminal=false
+Categories=Development;IDE;
+StartupWMClass=jetbrains-pycharm
